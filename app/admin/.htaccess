@@ -1,0 +1,21 @@
+<IfModule mod_rewrite.c>
+RewriteEngine on
+ErrorDocument 404 http://localhost/Arsip/app/admin/home.php?module=pages/views/v_404
+
+RewriteRule ^dashboard$ home.php [L]
+RewriteRule ^anggota$ home.php?module=pages/views/v_anggota [L]
+RewriteRule ^arsip$ home.php?module=pages/views/v_arsip [L]
+RewriteRule ^Verifikasi$ home.php?module=pages/views/anggota-verifikasi [L]
+RewriteRule ^Persetujuan$ home.php?module=pages/views/v_Persetujuan [L]
+RewriteRule ^ap$ home.php?module=pages/views/ap.php [L]
+RewriteRule ^administrator$ home.php?module=pages/views/v_administrator [L]
+RewriteRule ^profil-saya$ home.php?module=pages/views/v_profile_saya [L]
+RewriteRule ^identitas-app$ home.php?module=pages/views/v_identitas_app [L]
+RewriteRule ^Riwayat$ home.php?module=pages/views/v_riwayat [L]
+RewriteRule ^kategori$ home.php?module=pages/views/v_kategori [L]
+
+RewriteRule ^keluar$ logout.php [L]
+
+# Kode ekspor
+
+</IfModule>

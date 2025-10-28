@@ -1,0 +1,15 @@
+<IfModule mod_rewrite.c>
+RewriteEngine on
+ErrorDocument 404 http://localhost/tvri_p/404
+
+RewriteRule ^dashboard$ home.php [L]
+RewriteRule ^peminjaman-alat$ home.php?module=pages/views/v_peminjaman [L]
+RewriteRule ^pengembalian-alat$ home.php?module=pages/views/v_pengembalian [L]
+RewriteRule ^Arsip$ home.php?module=pages/views/v_uploadarsip [L]
+RewriteRule ^File$ home.php?module=pages/views/v_fileskripsi [L]
+RewriteRule ^profil-saya$ home.php?module=pages/views/v_profil [L]
+RewriteRule ^pesan$ home.php?module=pages/views/v_pesan [L]
+RewriteRule ^Anggota$ home.php?module=pages/views/anggota [L]
+
+RewriteRule ^keluar$ logout.php [L]
+</IfModule>
